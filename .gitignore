@@ -1,0 +1,28 @@
+# Compilación de .NET
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+*.nupkg
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Configuración local (puede contener valores propios del equipo)
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+.env
+*.env
+
+# Temporales y registros
+*.log
+*.tmp
+TestResults/
